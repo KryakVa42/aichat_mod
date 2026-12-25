@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "aichat",
+  "version": "1.1.0",
+  "name": "AI Chat",
+  "description": "Чат с ИИ прямо в Minecraft",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.aichat.AiChatMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
